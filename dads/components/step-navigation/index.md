@@ -1,5 +1,5 @@
 ---
-title: "ステップナビゲーション 概要"
+title: "ステップ表示 概要"
 category: "components"
 slug: "step-navigation"
 document_type: "reference"
@@ -7,11 +7,15 @@ source_url: "https://design.digital.go.jp/dads/components/step-navigation/"
 language: "ja"
 ---
 
-# ステップナビゲーション （ 概要 ）
+# ステップ表示 （ 概要 ）
 
-[2026年11月27日更新](changelog.md)
+[2026年12月23日更新](changelog.md)
 
-![スクリーンショット：ステップナビゲーションの2つのパターンが縦に並んでいる。上は5つのステップを横に並べ、下は同じ内容を縦に並べている。ステップは順に「①基本情報入力」「②利用規約の確認」「③本人確認」「④顔写真の登録」「⑤申請情報の入力」で、①から③にはグレーの丸にチェックマークが付き、④は黒く塗られて二重丸になっており、⑤は白い丸で示されている。](https://design.digital.go.jp/dads/images/components/step-navigation/overview/step_navigation_overview.png)
+## \[インフォメーション]名称変更について
+
+ステップナビゲーションは名称変更してステップ表示になりました。
+
+![スクリーンショット：ステップ表示の2つのパターンが縦に並んでいる。上は5つのステップを横に並べ、下は同じ内容を縦に並べている。ステップは順に「①基本情報入力」「②利用規約の確認」「③本人確認」「④顔写真の登録」「⑤申請情報の入力」で、①から③にはグレーの丸にチェックマークが付き、テキストに下線が付いている。④は黒く塗られて二重丸になっており、⑤は白い丸で示されている。](https://design.digital.go.jp/dads/images/components/step-navigation/overview/step_navigation_overview.png)
 
 一連の手続きを論理的なステップで提示して、完了までに必要な作業を俯瞰したり、進行状況を把握したりできるようにするコンポーネントです。ナビゲーションとして使用する場合もあります。
 
@@ -46,10 +50,10 @@ language: "ja"
 
 ## 各種リソース
 
-| 種別       | リソース                                                                                                                                                                                                         | 状態  |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                                                                                   | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/step-navigation)                                                              | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=%2Fdocs%2Fcomponents-%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%83%8A%E3%83%93%E3%82%B2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3--docs) | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/StepNavigation)                                                              | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-stepnavigation--docs)                                                                                  | 提供中 |
+| 種別       | リソース                                                                                                                                                            | 状態  |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                                      | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/step-navigation)                 | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=%2Fdocs%2Fcomponents-%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E8%A1%A8%E7%A4%BA--docs) | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/StepNavigation)                 | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-stepnavigation--docs)                                     | 提供中 |

@@ -9,7 +9,7 @@ language: "ja"
 
 # ウェブアクセシビリティ （ ページリスト ）
 
-[2025年12月10日更新](../changelog.md)
+[2026年12月23日更新](../changelog.md)
 
 ウェブアクセシビリティ方針に記載されている「[対象範囲](../index.md#h2-%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2)」に基づき、デジタル庁デザインシステム専用サイト（https\://design.digital.go.jp/dads/）のページから、ウェブページ一式を代表するウェブページとして25ページを選択しました。
 
@@ -27,24 +27,28 @@ language: "ja"
   [https://design.digital.go.jp/dads/foundations/icon/](../../foundations/icon/index.md)
 - アイコン：アクセシビリティ\
   [https://design.digital.go.jp/dads/foundations/icon/accessibility/](../../foundations/icon/index.md)
+- ローカルデザインシステム（スタイルガイド）\
+  [https://design.digital.go.jp/dads/guidance/local-design-system/](../../guidance/local-design-system/index.md)
 - コンポーネント\
   [https://design.digital.go.jp/dads/components/](../../components/index.md)
 - カード\
   [https://design.digital.go.jp/dads/components/card/](../../components/card/index.md)
-- カード：使い方\
-  [https://design.digital.go.jp/dads/components/card/usage/](../../components/card/index.md)
+- カード：作例\
+  [https://design.digital.go.jp/dads/components/card/example/](../../components/card/index.md)
+- カルーセル\
+  [https://design.digital.go.jp/dads/components/carousel/](../../components/carousel/index.md)
 - 緊急時バナー\
   [https://design.digital.go.jp/dads/components/emergency-banner/](../../components/emergency-banner/index.md)
-- パンくずリスト\
+- パンくずナビゲーション\
   [https://design.digital.go.jp/dads/components/breadcrumb/](../../components/breadcrumb/index.md)
 - 日付ピッカー／カレンダー\
   [https://design.digital.go.jp/dads/components/date-picker/](../../components/date-picker/index.md)
-- 日付ピッカー／カレンダー：使い方\
-  [https://design.digital.go.jp/dads/components/date-picker/usage/](../../components/date-picker/index.md)
 - 日付ピッカー／カレンダー：アクセシビリティ\
   [https://design.digital.go.jp/dads/components/date-picker/accessibility/](../../components/date-picker/index.md)
 - 日付ピッカー／カレンダー：更新履歴\
   [https://design.digital.go.jp/dads/components/date-picker/changelog/](../../components/date-picker/changelog.md)
+- ファイルアップロード／ドロップエリア\
+  [https://design.digital.go.jp/dads/components/file-upload/](../../components/file-upload/index.md)
 - インプットテキスト：使い方\
   [https://design.digital.go.jp/dads/components/input-text/usage/](../../components/input-text/index.md)
 - インプットテキスト：アクセシビリティ\
@@ -61,9 +65,5 @@ language: "ja"
   [https://design.digital.go.jp/dads/search/?q=%E3%83%9C%E3%82%BF%E3%83%B3](https://design.digital.go.jp/dads/search/)
 - お知らせ：ドキュメント\
   [https://design.digital.go.jp/dads/updates-dads/](../../updates/updates-dads/index.md)
-- お知らせ：デザインデータ\
-  [https://design.digital.go.jp/dads/updates-design/](../../updates/updates-design/index.md)
 - ウェブアクセシビリティ\
   [https://design.digital.go.jp/dads/webaccessibility/](../index.md)
-- ウェブアクセシビリティ：検証結果（令和6年度）\
-  [https://design.digital.go.jp/dads/webaccessibility/result-2024/](../result-2024/index.md)

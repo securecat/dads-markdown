@@ -9,6 +9,68 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年12月23日
+
+  - [ウェブアクセシビリティ ](../../webaccessibility/index.md)（Rev 004）
+
+    - 2026年12月のウェブアクセシビリティ検証結果を公開
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 009）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [基本デザイン：代替テキスト ](../../foundations/alt-text/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 005）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：ステップ表示 ](../../components/step-navigation/index.md)（Rev 003）
+
+    - コンポーネント名を「ステップナビゲーション」から「ステップ表示」に変更
+
+  - [コンポーネント：ラジオボタン ](../../components/radio/index.md)（Rev 005）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 004）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：インプットテキスト ](../../components/input-text/index.md)（Rev 004）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：ヘッダーコンテナ ](../../components/header-container/index.md)（Rev 005）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：ハンバーガーメニューボタン ](../../components/hamburger-menu-button/index.md)（Rev 004）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：ファイルアップロード／ドロップエリア ](../../components/file-upload/index.md)（Rev 004）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：ディバイダー ](../../components/divider/index.md)（Rev 004）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 005）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：ボタン ](../../components/button/index.md)（Rev 007）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
+  - [コンポーネント：パンくずナビゲーション ](../../components/breadcrumb/index.md)（Rev 005）
+
+    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+
 - 2026年12月9日
 
   - [コンポーネント：ファイルアップロード／ドロップエリア ](../../components/file-upload/index.md)（Rev 003）
@@ -60,7 +122,7 @@ language: "ja"
 
     - 「概要」の「注意が必要なケース」に「原則としてスイッチを無効化しない」を追加
 
-  - [コンポーネント：ステップナビゲーション ](../../components/step-navigation/index.md)（Rev 002）
+  - [コンポーネント：ステップ表示 ](../../components/step-navigation/index.md)（Rev 002）
 
     - 「概要」の「ユースケース」に「ステップ間を移動できるようにするとき」を追加
 
@@ -488,7 +550,7 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：ステップナビゲーション ](../../components/step-navigation/index.md)（Rev 001）
+  - [コンポーネント：ステップ表示 ](../../components/step-navigation/index.md)（Rev 001）
 
     - 初版公開
 
@@ -572,10 +634,6 @@ language: "ja"
 
     - サードパーティライセンスについての記述を追加
 
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 004）
-
-    - 「機能カラー」にフォーカスカラーおよび検索ハイライトカラーを追加
-
   - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 008）
 
     - 「フォントファミリー」のCSSの記述例を簡素化し、HTMLの記述例（Google Fontsを利用する場合）を追加
@@ -583,6 +641,10 @@ language: "ja"
     - 「書体の太さ」の記述を修正（現在のNoto Sans JPおよびNoto Sans Monoではバリアブルフォントが利用できるようになっているため）
 
       > なお、CSS Fonts Module Level 4ではバリアブルフォントが導入される前提で、1から1000までの任意の数値を受け付けるようになっています。~~（Noto Sans JPおよびNoto Sans Monoでは利用できません）~~
+
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 004）
+
+    - 「機能カラー」にフォーカスカラーおよび検索ハイライトカラーを追加
 
 - 2026年7月22日
 
@@ -820,13 +882,13 @@ language: "ja"
 
 - 2025年4月23日
 
-  - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 001）
-
-    - 初版公開
-
   - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 007）
 
     - Displayテキストスタイルに太さレベルBを追加
+
+  - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 001）
+
+    - 初版公開
 
 - 2025年3月26日
 
@@ -835,10 +897,6 @@ language: "ja"
     - 初版公開
 
 - 2025年2月28日
-
-  - [リソース ](../../resources/index.md)（Rev 002）
-
-    - デジタル庁デザインシステムの特定バージョン取得に関する説明と問い合わせフォームへのリンクを追加
 
   - [コンポーネント：テーブル／データテーブル ](../../components/table/index.md)（Rev 001）
 
@@ -940,10 +998,6 @@ language: "ja"
 
 - 2024年9月25日
 
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 002）
-
-    - グレーのカラー定義名を「Grey」から「Gray」に変更
-
   - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 005）
 
     - 太さレベルにv2系統では使用していないMediumが含まれていたのを削除
@@ -951,6 +1005,10 @@ language: "ja"
     - テキストスタイル名の構成において行高を%表記の値のまま記述するように変更
     - 行高175%のStandardテキストスタイルを追加
     - Standardテキストスタイルの文字間隔をフォントサイズの大小に応じて調整するように変更
+
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 002）
+
+    - グレーのカラー定義名を「Grey」から「Gray」に変更
 
 - 2024年9月10日
 
@@ -1008,10 +1066,6 @@ language: "ja"
 
     - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
 
-  - [リソース ](../../resources/index.md)（Rev 001）
-
-    - 初版公開
-
   - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
     - 初版公開
@@ -1033,6 +1087,10 @@ language: "ja"
     - 初版公開
 
   - [ガイダンス：アクセシビリティ ](../../guidance/accessibility/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
 
     - 初版公開
 
@@ -1061,9 +1119,5 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：ボタン ](../../components/button/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
 
     - 初版公開

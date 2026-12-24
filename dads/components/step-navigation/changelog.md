@@ -1,5 +1,5 @@
 ---
-title: "ステップナビゲーション 更新履歴"
+title: "ステップ表示 更新履歴"
 category: "components"
 slug: "step-navigation"
 document_type: "changelog"
@@ -7,9 +7,15 @@ source_url: "https://design.digital.go.jp/dads/components/step-navigation/change
 language: "ja"
 ---
 
-# ステップナビゲーション （ 更新履歴 ）
+# ステップ表示 （ 更新履歴 ）
 
-[コンポーネント：ステップナビゲーション（概要）へ戻る](index.md)
+[コンポーネント：ステップ表示（概要）へ戻る](index.md)
+
+## Rev 003
+
+2026年12月23日
+
+- コンポーネント名を「ステップナビゲーション」から「ステップ表示」に変更
 
 ## Rev 002
 

@@ -150,7 +150,7 @@ language: "ja"
 
 ### 行の選択
 
-![スクリーンショット：各行の先頭にチェックボックスの配置されたテーブル。チェックいる行は、行全体が薄い青色でハイライトされている。](https://design.digital.go.jp/dads/images/components/table/usage/table_selecting_row.png)
+![スクリーンショット：各行の先頭にチェックボックスの配置されたテーブル。チェックされている行は、行全体が薄い青色でハイライトされている。](https://design.digital.go.jp/dads/images/components/table/usage/table_selecting_row.png)
 
 - 行の先頭にあるチェックボックスで行の選択ができます。選択された行はハイライト表示になります。
 - テーブルが行の選択を含む場合、ボーダーと背景色の有無に関わらず背景色とのコントラスト比が3:1を下回らないよう留意してください。

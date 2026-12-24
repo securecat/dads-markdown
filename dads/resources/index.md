@@ -9,8 +9,6 @@ language: "ja"
 
 # リソース
 
-[2025年2月28日更新](changelog.md)
-
 デジタル庁が提供する、デジタル庁デザインシステムのデザインデータや、連携可能な各種リソースです。用途の必要性に応じてあわせてご利用ください。
 
 ## デザインデータ（Figma）
@@ -30,7 +28,7 @@ language: "ja"
 
 ## ドキュメント・アクセシビリティガイドライン（Markdown）
 
-- [デジタル庁デザインシステムβ版サイト ドキュメント（Markdown）2026年12月9日版](https://design.digital.go.jp/dads/dads-markdown-20261209.zip)
+- [デジタル庁デザインシステムβ版サイト ドキュメント（Markdown）2026年12月23日版](https://design.digital.go.jp/dads/dads-markdown-20261223.zip)
 
 デザインシステム本体（本ウェブサイト）を構成する全てのドキュメント・アクセシビリティガイドラインをMarkdown形式で提供しています。
 
@@ -42,9 +40,11 @@ language: "ja"
 
 ## イラストレーション・アイコン素材
 
-- [イラストレーション・アイコン素材｜デジタル庁](https://www.digital.go.jp/policies/servicedesign/designsystem/Illustration_Icons)
+行政手続きの説明コンテンツ等での利用を念頭に置いて作成されたアセットです。[イラストレーション・アイコン素材利用規約](illustration-icons/terms-of-use/index.md)の範囲において無料で自由にご利用いただけます。
 
-行政手続きの説明コンテンツ等での利用を念頭に置いて作成されたアセットです。[イラストレーション・アイコン素材利用規約](https://www.digital.go.jp/policies/servicedesign/designsystem/Illustration_Icons/terms_of_use)の範囲において無料で自由にご利用いただけます。
+- [イラストレーション素材（zip/5,573KB）](https://design.digital.go.jp/dads/resources/illustration-icons/illustration-20230627.zip) 2023年6月27日公開
+- [アイコン素材（zip/1,152KB）](https://design.digital.go.jp/dads/resources/illustration-icons/icons-20230627.zip) 2023年6月27日公開
+- [ウェブ向け最適化済みアイコン素材（zip/46KB）](https://design.digital.go.jp/dads/resources/illustration-icons/icons-svg-web-optimized-20261223.zip) 2026年12月23日公開
 
 ## デジタル庁デザインシステムの特定バージョン
 

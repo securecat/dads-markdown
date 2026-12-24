@@ -41,7 +41,7 @@ language: "ja"
   [水平メニューは、利用者を目的のページに誘導したり、コンテンツをわかりやすく表示するためのものです。ウェブサイトやアプリの中で一貫して表示し、回遊のための導線とします。](horizontal-menu/index.md)
 - ### [スクロールトップボタン](scroll-top-button/index.md)
   [スクロールトップボタンは、ページの先頭へ迅速に移動するために使用されます。](scroll-top-button/index.md)
-- ### [ステップナビゲーション](step-navigation/index.md)
+- ### [ステップ表示](step-navigation/index.md)
   [一連の手続きを論理的なステップで提示して、完了までに必要な作業を俯瞰したり、進行状況を把握したりできるようにするコンポーネントです。ナビゲーションとして使用する場合もあります。](step-navigation/index.md)
 - ### [説明リスト](description-list/index.md)
   [「説明したいこと」と「その説明文」のペアを1つの項目として数え、それが複数連なるようなコンテンツの時に使用します。](description-list/index.md)
