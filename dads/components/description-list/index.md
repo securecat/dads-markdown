@@ -52,10 +52,10 @@ language: "ja"
 
 ## 各種リソース
 
-| 種別       | リソース                                                                                                                                             | 状態   |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---- |
-| デザイン     | Figmaデザインデータ                                                                                                                                     | 提供予定 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/description-list) | 提供中  |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-説明リスト--docs)                                       | 提供中  |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Dl)              | 提供中  |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-説明リスト--docs)                               | 提供中  |
+| 種別       | リソース                                                                                                                                                   | 状態   |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ---- |
+| デザイン     | Figmaデザインデータ                                                                                                                                           | 提供予定 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/description-list)       | 提供中  |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=%2Fdocs%2Fcomponents-%E8%AA%AC%E6%98%8E%E3%83%AA%E3%82%B9%E3%83%88--docs) | 提供中  |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Dl)                    | 提供中  |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-説明リスト--docs)                                     | 提供中  |

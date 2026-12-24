@@ -30,7 +30,7 @@ language: "ja"
 
 ## ドキュメント・アクセシビリティガイドライン（Markdown）
 
-- [デジタル庁デザインシステムβ版サイト ドキュメント（Markdown）2026年11月27日版](https://design.digital.go.jp/dads/dads-markdown-20261127.zip)
+- [デジタル庁デザインシステムβ版サイト ドキュメント（Markdown）2026年12月9日版](https://design.digital.go.jp/dads/dads-markdown-20261209.zip)
 
 デザインシステム本体（本ウェブサイト）を構成する全てのドキュメント・アクセシビリティガイドラインをMarkdown形式で提供しています。
 

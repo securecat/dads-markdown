@@ -9,6 +9,17 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年12月9日
+
+  - [コンポーネント：ファイルアップロード／ドロップエリア ](../../components/file-upload/index.md)（Rev 003）
+
+    - 「概要」および「使い方」の画像と代替テキストを更新
+    - 「概要」に「注意が必要なケース」を追加
+    - 「コンポーネント要素：通常時（ファイル未選択）」からドロップ領域拡大チェックボックスを削除し、ドロップエリアの説明を修正
+    - 「ドラッグ＆ドロップの範囲の拡大」を「ドロップエリアのタイプ」に変更し、加筆修正
+    - 「ノーマルタイプ」を追加し、どのようなフォームでも使用できることを明記
+    - 「フルビューポートタイプ」を追加し、1つのドロップエリアしかない場合に限り使用できること、複数のドロップエリアのページがある場合はノーマルタイプを使用することを説明
+
 - 2026年11月27日
 
   - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 004）
@@ -561,6 +572,10 @@ language: "ja"
 
     - サードパーティライセンスについての記述を追加
 
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 004）
+
+    - 「機能カラー」にフォーカスカラーおよび検索ハイライトカラーを追加
+
   - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 008）
 
     - 「フォントファミリー」のCSSの記述例を簡素化し、HTMLの記述例（Google Fontsを利用する場合）を追加
@@ -568,10 +583,6 @@ language: "ja"
     - 「書体の太さ」の記述を修正（現在のNoto Sans JPおよびNoto Sans Monoではバリアブルフォントが利用できるようになっているため）
 
       > なお、CSS Fonts Module Level 4ではバリアブルフォントが導入される前提で、1から1000までの任意の数値を受け付けるようになっています。~~（Noto Sans JPおよびNoto Sans Monoでは利用できません）~~
-
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 004）
-
-    - 「機能カラー」にフォーカスカラーおよび検索ハイライトカラーを追加
 
 - 2026年7月22日
 
@@ -809,13 +820,13 @@ language: "ja"
 
 - 2025年4月23日
 
-  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 007）
-
-    - Displayテキストスタイルに太さレベルBを追加
-
   - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 001）
 
     - 初版公開
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 007）
+
+    - Displayテキストスタイルに太さレベルBを追加
 
 - 2025年3月26日
 
@@ -929,6 +940,10 @@ language: "ja"
 
 - 2024年9月25日
 
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 002）
+
+    - グレーのカラー定義名を「Grey」から「Gray」に変更
+
   - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 005）
 
     - 太さレベルにv2系統では使用していないMediumが含まれていたのを削除
@@ -936,10 +951,6 @@ language: "ja"
     - テキストスタイル名の構成において行高を%表記の値のまま記述するように変更
     - 行高175%のStandardテキストスタイルを追加
     - Standardテキストスタイルの文字間隔をフォントサイズの大小に応じて調整するように変更
-
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 002）
-
-    - グレーのカラー定義名を「Grey」から「Gray」に変更
 
 - 2024年9月10日
 
@@ -1001,11 +1012,11 @@ language: "ja"
 
     - 初版公開
 
-  - [はじめに：はじめて本ウェブサイトを見る方へ ](../../introduction/about/index.md)（Rev 001）
+  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
     - 初版公開
 
-  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
+  - [はじめに：はじめて本ウェブサイトを見る方へ ](../../introduction/about/index.md)（Rev 001）
 
     - 初版公開
 
@@ -1022,10 +1033,6 @@ language: "ja"
     - 初版公開
 
   - [ガイダンス：アクセシビリティ ](../../guidance/accessibility/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
 
     - 初版公開
 
@@ -1054,5 +1061,9 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：ボタン ](../../components/button/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
 
     - 初版公開

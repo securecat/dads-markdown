@@ -37,7 +37,7 @@ language: "ja"
 | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
 | デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                                      | 提供中 |
 | HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/date-picker)                     | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-日付ピッカー--docs)                                                     | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=%2Fdocs%2Fcomponents-%E6%97%A5%E4%BB%98%E3%83%94%E3%83%83%E3%82%AB%E3%83%BC--docs) | 提供中 |
 | React版実装 | [ソースコード（GitHub） - Consolidated \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/DatePicker)      | 提供中 |
 |          | [サンプル（Storybook） - Consolidated \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-datepicker-datepicker--docs)               | 提供中 |
 |          | [ソースコード（GitHub）- Separated \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/SeparatedDatePicker) | 提供中 |
