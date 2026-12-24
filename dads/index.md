@@ -7,7 +7,7 @@ source_url: "https://design.digital.go.jp/dads/"
 language: "ja"
 ---
 
-# デジタル庁デザインシステムβ版 v2.18.0
+# デジタル庁デザインシステムβ版 v2.18.1
 
 ようこそデジタル庁デザインシステムへ
 
@@ -50,29 +50,51 @@ language: "ja"
 
 ### [ドキュメント](updates/updates-dads/index.md)
 
-- 2026年10月13日
+- 2026年10月14日
 
-  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](guidance/local-design-system/index.md)（Rev 003）
+  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](guidance/local-design-system/index.md)（Rev 004）
 
-    - 説明文の一部を画像キャプションでの表現に変更
+    - 文言を一部修正
+
+  - [ガイダンス：デザインシステムとは ](guidance/design-system/index.md)（Rev 004）
+
+    - 文言を一部修正
+
+  - [コンポーネント：テーブル／データテーブル ](components/table/index.md)（Rev 003）
+
+    - 文言を一部修正
+
+  - [コンポーネント：メガメニュー ](components/mega-menu/index.md)（Rev 002）
+
+    - 冒頭画像を差し替え
+
+  - [コンポーネント：水平メニュー ](components/horizontal-menu/index.md)（Rev 002）
+
+    - 冒頭画像を差し替え
 
 ### [デザインデータ](updates/updates-design/index.md)
 
-- 2026年9月9日
+- 2026年10月14日
 
-  デザインデータ（Figma）v2.18.0を公開しました。
+  デザインデータ（Figma）v2.18.1を公開しました。
 
-  v2.18.0の更新内容
+  v2.18.1の更新内容
+
+  - 水平メニュー
+
+    - Defaultステートのウェイトを細字に変更
+    - Sub menu: openのウェイトを太字および下ボーダーを表示
 
   - メガメニュー
 
-    - 初版公開
+    - コンポーネントから閉じるボタンを削除
+    - オーバーレイシェードを削除
+    - 外周の色をBlackからGray-420に変更
+    - 装飾付きの作例を追加
+    - チップ付き見出しの作例の閉じるボタンの付け方を変更
+    - 水平メニューと組み合わせた作例を修正
 
-  - モーダルダイアログ
-
-    - 作例を修正
-
-  [ 「v2.18.0の更新内容」の先頭に戻る](#v2.18.0-details)
+  [ 「v2.18.1の更新内容」の先頭に戻る](#v2.18.1-details)
 
 ### [コードスニペット](updates/updates-code-snippet/index.md)
 
@@ -92,5 +114,5 @@ language: "ja"
 
 ### [その他](updates/updates-misc/index.md)
 
-- 2026年10月13日
+- 2026年10月14日
   - 本ウェブサイトのMarkdownファイル一式を更新しました。

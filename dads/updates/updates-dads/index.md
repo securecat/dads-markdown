@@ -9,6 +9,28 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年10月14日
+
+  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](../../guidance/local-design-system/index.md)（Rev 004）
+
+    - 文言を一部修正
+
+  - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 004）
+
+    - 文言を一部修正
+
+  - [コンポーネント：テーブル／データテーブル ](../../components/table/index.md)（Rev 003）
+
+    - 文言を一部修正
+
+  - [コンポーネント：メガメニュー ](../../components/mega-menu/index.md)（Rev 002）
+
+    - 冒頭画像を差し替え
+
+  - [コンポーネント：水平メニュー ](../../components/horizontal-menu/index.md)（Rev 002）
+
+    - 冒頭画像を差し替え
+
 - 2026年10月13日
 
   - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](../../guidance/local-design-system/index.md)（Rev 003）
@@ -33,11 +55,11 @@ language: "ja"
 
 - 2026年9月9日
 
-  - [コンポーネント：テーブルコントロール ](../../components/table-control/index.md)（Rev 001）
+  - [コンポーネント：目次 ](../../components/toc/index.md)（Rev 001）
 
     - 初版公開
 
-  - [コンポーネント：タブ ](../../components/tab/index.md)（Rev 001）
+  - [コンポーネント：テーブルコントロール ](../../components/table-control/index.md)（Rev 001）
 
     - 初版公開
 
@@ -113,7 +135,7 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：目次 ](../../components/toc/index.md)（Rev 001）
+  - [コンポーネント：タブ ](../../components/tab/index.md)（Rev 001）
 
     - 初版公開
 
@@ -211,6 +233,10 @@ language: "ja"
 
 - 2025年12月24日
 
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 002）
+
+    - エラーテキストと文字数カウンターのレイアウトを変更
+
   - [コンポーネント：ファイルアップロード／ドロップエリア ](../../components/file-upload/index.md)（Rev 001）
 
     - 初版公開
@@ -218,10 +244,6 @@ language: "ja"
   - [コンポーネント：カルーセル ](../../components/carousel/index.md)（Rev 001）
 
     - 初版公開
-
-  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 002）
-
-    - エラーテキストと文字数カウンターのレイアウトを変更
 
 - 2025年12月10日
 
@@ -235,14 +257,14 @@ language: "ja"
 
     - 「JIS X 8341-3:2016、WCAG、WAI-ARIA等の各ガイドライン」の項におけるリストから、WCAG 2.0勧告およびWCAG 2.1勧告のリンクを削除（このふたつの内容はWCAG 2.2勧告に包含されるため、最新であるWCAG 2.2勧告のみのリンクとした。ただし、WCAG 2.0はJIS X 8341-3:2016と直接互換する勧告、WCAG 2.1は達成基準4.1.1を含む最新の勧告という観点から、参照先ガイドラインとしてはリンク無しでリスト内に存続）
 
+  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 003）
+
+    - リンクテキストのActiveカラーをOrange-700からOrange-800へ修正。テキストのコントラスト要件を満たしていなかったため
+
   - [基本デザイン：エレベーション ](../../foundations/elevation/index.md)（Rev 002）
 
     - ドロップシャドウではコントラスト比を確保できないことを加筆
     - 強制カラーモードを考慮し、オーバーレイシェード上の要素にボーダーをつけることを加筆
-
-  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 003）
-
-    - リンクテキストのActiveカラーをOrange-700からOrange-800へ修正。テキストのコントラスト要件を満たしていなかったため
 
   - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 003）
 
@@ -429,6 +451,10 @@ language: "ja"
 
     - 初版公開
 
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
+
+    - 初版公開
+
   - [コンポーネント：セレクトボックス ](../../components/select/index.md)（Rev 001）
 
     - 初版公開
@@ -438,10 +464,6 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：ノティフィケーションバナー ](../../components/notification-banner/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 001）
 
     - 初版公開
 
@@ -489,7 +511,7 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
+  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 001）
 
     - 初版公開
 
@@ -601,6 +623,14 @@ language: "ja"
 
     - 初版公開
 
+  - [基本デザイン：余白 ](../../foundations/spacing/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 001）
+
+    - 初版公開
+
   - [基本デザイン：レイアウト ](../../foundations/layout/index.md)（Rev 001）
 
     - 初版公開
@@ -614,14 +644,6 @@ language: "ja"
     - 初版公開
 
   - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [基本デザイン：余白 ](../../foundations/spacing/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 001）
 
     - 初版公開
 

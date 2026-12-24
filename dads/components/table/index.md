@@ -9,7 +9,7 @@ language: "ja"
 
 # テーブル／データテーブル （ 概要 ）
 
-[2025年6月25日更新](changelog.md)
+[2026年10月14日更新](changelog.md)
 
 ![スクリーンショット：テーブルとデータテーブル](https://design.digital.go.jp/dads/images/components/table/overview/table_overview.png)
 
@@ -33,9 +33,9 @@ language: "ja"
 
 ## 注意が必要なケース
 
-- 単なる名前–値のペアは説明リスト要素を使う
+- 単なる名前–値のペアは説明リストを使う
 
-  行と列で表現する必要のないシンプルな情報には、説明リスト要素（今後提供予定）を使用します。
+  行と列で表現する必要のないシンプルな情報には、説明リストコンポーネントを使用します。
 
 - レイアウト目的では使用しない
 
@@ -45,6 +45,7 @@ language: "ja"
 
 - [カード](../card/index.md)
 - [リソースリスト](../resource-list/index.md)
+- [説明リスト](../description-list/index.md)
 
 ## 各種リソース
 
@@ -58,7 +59,7 @@ language: "ja"
 
 # テーブル／データテーブル （ 使い方 ）
 
-[2025年6月25日更新](changelog.md)
+[2026年10月14日更新](changelog.md)
 
 ## コンポーネント要素
 
@@ -185,7 +186,7 @@ language: "ja"
 
 # テーブル／データテーブル （ アクセシビリティ ）
 
-[2025年6月25日更新](changelog.md)
+[2026年10月14日更新](changelog.md)
 
 ## シンプルな構造で作る
 
