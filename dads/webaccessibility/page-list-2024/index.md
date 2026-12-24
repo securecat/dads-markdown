@@ -32,7 +32,7 @@ language: "ja"
 - アクセシビリティ\
   [https://design.digital.go.jp/guidance/accessibility/](../../guidance/accessibility/index.md)
 - スタイルガイド\
-  [https://design.digital.go.jp/guidance/style-guides/](../../guidance/style-guides/index.md)
+  [https://design.digital.go.jp/guidance/style-guides/](https://design.digital.go.jp/dads/guidance/style-guides/)
 - 基本デザイン\
   [https://design.digital.go.jp/foundations/](../../foundations/index.md)
 - カラー\

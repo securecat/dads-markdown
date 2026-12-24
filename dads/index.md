@@ -50,91 +50,21 @@ language: "ja"
 
 ### [ドキュメント](updates/updates-dads/index.md)
 
-- 2026年9月9日
+- 2026年10月8日
 
-  - [コンポーネント：テーブルコントロール ](components/table-control/index.md)（Rev 001）
+  - [ガイダンス：ローカルデザインシステム ](guidance/local-design-system/index.md)（Rev 002）
 
-    - 初版公開
+    - ページ名を「スタイルガイド」から「ローカルデザインシステム（スタイルガイド）」に変更
+    - ローカルデザインシステムの解説を追加
+    - プラットフォーム型デザインシステムの説明を「デザインシステムとは」のページに移動
 
-  - [コンポーネント：タブ ](components/tab/index.md)（Rev 001）
+  - [ガイダンス：使い方 ](guidance/how-to-use/index.md)（Rev 002）
 
-    - 初版公開
+    - 「スタイルガイドを作る」を「ローカルデザインシステムを作る」に変更
 
-  - [コンポーネント：スイッチ ](components/switch/index.md)（Rev 001）
+  - [ガイダンス：デザインシステムとは ](guidance/design-system/index.md)（Rev 003）
 
-    - 初版公開
-
-  - [コンポーネント：ステップナビゲーション ](components/step-navigation/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：検索ボックス ](components/search-box/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：スクロールトップボタン ](components/scroll-top-button/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：リソースリスト ](components/resource-list/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：プログレスインジケーター ](components/progress-indicator/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：ページナビゲーション ](components/page-navigation/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：注釈ブロック ](components/notice-block/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：モーダルダイアログ ](components/modal-dialog/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：メガメニュー ](components/mega-menu/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：画像 ](components/image/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：水平メニュー ](components/horizontal-menu/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：説明リスト ](components/description-list/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：コンボボックス ](components/combobox/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：チップタグ ](components/chip-tag/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：チップラベル ](components/chip-label/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：ボトムナビゲーション ](components/bottom-navigation/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：引用ブロック ](components/blockquote/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：目次 ](components/toc/index.md)（Rev 001）
-
-    - 初版公開
+    - 「プラットフォーム型デザインシステムとしてのデジタル庁デザインシステム」を追加
 
 ### [デザインデータ](updates/updates-design/index.md)
 
@@ -172,5 +102,5 @@ language: "ja"
 
 ### [その他](updates/updates-misc/index.md)
 
-- 2026年9月9日
+- 2026年10月8日
   - 本ウェブサイトのMarkdownファイル一式を更新しました。
