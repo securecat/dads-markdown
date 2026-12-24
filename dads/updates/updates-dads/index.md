@@ -9,6 +9,34 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年8月19日
+
+  - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 002）
+
+    - β版表示についての言及を追記
+
+  - [コンポーネント：パンくずナビゲーション ](../../components/breadcrumb/index.md)（Rev 002）
+
+    - パンくずリスト→パンくずナビゲーションに名称変更
+
+- 2026年8月5日
+
+  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 003）
+
+    - サードパーティライセンスについての記述を追加
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 008）
+
+    - 「フォントファミリー」のCSSの記述例を簡素化し、HTMLの記述例（Google Fontsを利用する場合）を追加
+
+    - 「書体の太さ」の記述を修正（現在のNoto Sans JPおよびNoto Sans Monoではバリアブルフォントが利用できるようになっているため）
+
+      > なお、CSS Fonts Module Level 4ではバリアブルフォントが導入される前提で、1から1000までの任意の数値を受け付けるようになっています。~~（Noto Sans JPおよびNoto Sans Monoでは利用できません）~~
+
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 004）
+
+    - 「機能カラー」にフォーカスカラーおよび検索ハイライトカラーを追加
+
 - 2026年7月22日
 
   - [コンポーネント：ディスクロージャー ](../../components/disclosure/index.md)（Rev 002）
@@ -357,7 +385,7 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：パンくずリスト ](../../components/breadcrumb/index.md)（Rev 001）
+  - [コンポーネント：パンくずナビゲーション ](../../components/breadcrumb/index.md)（Rev 001）
 
     - 初版公開
 
@@ -433,13 +461,13 @@ language: "ja"
 
 - 2024年5月30日
 
-  - [ウェブアクセシビリティ ](../../webaccessibility/index.md)（Rev 001）
-
-    - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
-
   - [リソース ](../../resources/index.md)（Rev 001）
 
     - 初版公開
+
+  - [ウェブアクセシビリティ ](../../webaccessibility/index.md)（Rev 001）
+
+    - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
 
   - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
@@ -457,15 +485,11 @@ language: "ja"
 
     - 初版公開
 
-  - [ガイダンス：アクセシビリティ ](../../guidance/accessibility/index.md)（Rev 001）
-
-    - 初版公開
-
   - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 001）
 
     - 初版公開
 
-  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
+  - [ガイダンス：アクセシビリティ ](../../guidance/accessibility/index.md)（Rev 001）
 
     - 初版公開
 
@@ -474,6 +498,10 @@ language: "ja"
     - 初版公開
 
   - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
 
     - 初版公開
 

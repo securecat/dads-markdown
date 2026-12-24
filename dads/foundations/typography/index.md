@@ -9,7 +9,7 @@ language: "ja"
 
 # タイポグラフィ （ 概要 ）
 
-[2025年4月23日更新](changelog.md)
+[2026年8月5日更新](changelog.md)
 
 タイポグラフィの定義は、一貫性のあるユーザー体験を作り上げる上で極めて重要な役割を果たし、ウェブサイトの全体的な視覚的アイデンティティ、読みやすさ、ユーザー体験等に大きな影響を与えます。本定義はデザインシステム全体で使用する基本要素であり、この枠組みに基づいてウェブサイトのスタイルガイドにおけるタイポグラフィの計画を構築することとなります。
 
@@ -25,23 +25,27 @@ language: "ja"
 
 ```css
 body {
-  font-family:
-    'Noto Sans JP',
-    -apple-system,
-    BlinkMacSystemFont,
-    sans-serif;
+  font-family: 'Noto Sans JP', sans-serif;
 }
 
-code {
+pre, code {
   font-family: 'Noto Sans Mono', monospace;
 }
+```
+
+### HTMLの記述例（Google Fontsを利用する場合）
+
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+Mono:wght@100..900&display=swap">
 ```
 
 ## 書体の太さ（`font-weight`）
 
 フォントは太さの異なる書体グループを束ねてフォントファミリーとなっており、一般的な太さの名前（`normal`や`bold`等）と対になる数値のひとつに対応する特定の太さを持っています。実装上では、フォントの太さを指定するため、`font-weight`のプロパティを順に`100`、`200`、`300`、`400`（`normal`）、`500`、`600`、`700`（`bold`）、`800`、`900`という9つの数値で指定します（CSSでの初期値は`normal`です。FigmaではRegularが相当します）。
 
-なお、CSS Fonts Module Level 4ではバリアブルフォントが導入される前提で、1から1000までの任意の数値を受け付けるようになっています。（Noto Sans JPおよびNoto Sans Monoでは利用できません）
+なお、CSS Fonts Module Level 4ではバリアブルフォントが導入される前提で、1から1000までの任意の数値を受け付けるようになっています。
 
 デザインシステムでは数値の400のNormalを「N」、700のBoldを「B」という太さレベルで表しています。プロパティの指定に準じたフォントファミリーが提供されていない書体の場合は、CSSで指定したフォントの優先順に従って、提供されているいずれかのフォントで表示されます。（フォントが独自にウェイト名のマッピングを内部にもっていたとしても、CSSでは無視されます）
 
@@ -326,7 +330,7 @@ HTMLやCSS上では特定の用途で使用される書体スタイルが用意�
 
 # タイポグラフィ （ テキストスタイル一覧 ）
 
-[2025年4月23日更新](changelog.md)
+[2026年8月5日更新](changelog.md)
 
 デジタル庁デザインシステムで定義済みのテキストスタイルの見た目の一覧です。
 
@@ -446,7 +450,7 @@ HTMLやCSS上では特定の用途で使用される書体スタイルが用意�
 
 # タイポグラフィ （ アクセシビリティ ）
 
-[2025年4月23日更新](changelog.md)
+[2026年8月5日更新](changelog.md)
 
 タイポグラフィにおけるアクセシビリティ観点での留意点について説明します。
 
