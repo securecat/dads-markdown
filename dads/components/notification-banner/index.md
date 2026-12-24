@@ -1,5 +1,5 @@
 ---
-title: "ノティフィケーションバナー 概要"
+title: "ノティフィケーションバナー"
 category: "components"
 slug: "notification-banner"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # ノティフィケーションバナー （ 概要 ）
 
-[2025年1月9日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：ノティフィケーションバナーのデスクトップ表示とモバイル表示のパターン。](https://design.digital.go.jp/dads/images/components/notification-banner/overview/notification_overview.png)
 
 サイト/サービス全体に関わる、またはページや要素単位における重要度の高い情報を、ユーザーの操作に関わらず、サイト/サービス側からユーザーへ提示する場合に用いる通知バナーです。通知に対するユーザーアクションを要求することが可能です。メンテナンスを通知したい、ユーザーの対応が必要な情報を通知してアクションさせたい、といった要求に対応することができます。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                                | 状態  |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                          | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/notification-banner) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ノティフィケーションバナー--docs)                                  | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/NotificationBanner) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-notificationbanner--docs)                     | 提供中 |
+
+# ノティフィケーションバナー （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## ノティフィケーションバナータイプ
 
@@ -179,13 +193,3 @@ language: "ja"
 
 多くのウェブサイトではトップページの冒頭コンテンツとして重要なお知らせを掲載しています。\
 重要なお知らせは閲覧者に広く確実に伝達したいことから、一定期間に渡り掲載され続ける傾向があります。ここに過度な装飾やスタイリングを適用すると、トップページの各コンテンツへの注意を棄損し当該ウェブサイトで成すべき本質的な文脈が喪失するおそれがあります。重要なお知らせコンテンツでノティフィケーションバナーを使用する場合は、情報属性を持たないパターンを選択することで、適度な注意喚起を促しつつもトップページの各コンテンツへの視線誘導も維持できます。この作例ではニュートラルカラーを使用し、詳細の案内をしているページへアクションボタンでリンクしています。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                                | 状態  |
-| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                          | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/notification-banner) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ノティフィケーションバナー--docs)                                  | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/NotificationBanner) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-notificationbanner--docs)                     | 提供中 |

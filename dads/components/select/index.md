@@ -1,5 +1,5 @@
 ---
-title: "セレクトボックス 概要"
+title: "セレクトボックス"
 category: "components"
 slug: "select"
 document_type: "reference"
@@ -9,9 +9,25 @@ language: "ja"
 
 # セレクトボックス （ 概要 ）
 
-[2025年1月9日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：ラベル、要否ラベル、サポートテキストで構成されるセレクトボックス](https://design.digital.go.jp/dads/images/components/select/overview/select_overview.png)
+
+セレクトボックスは、複数の選択肢を提供するフォームコントロールです。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                    | 状態  |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                              | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/select)  | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-セレクトボックス--docs)                           | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Select) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-select--docs)                     | 提供中 |
+
+# セレクトボックス （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 仕様
 
@@ -51,13 +67,3 @@ language: "ja"
 ![スクリーンショット：選択肢が展開されたセレクトボックス。2件の選択肢が表示されている。](https://design.digital.go.jp/dads/images/components/select/overview/select_example_2.png)
 
 選択肢が2つしかないのに、セレクトボックスを使用しています。選択肢が5個以下の場合は、ラジオボタンを使用してください。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                    | 状態  |
-| -------- | --------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                              | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/select)  | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-セレクトボックス--docs)                           | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Select) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-select--docs)                     | 提供中 |

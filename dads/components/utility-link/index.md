@@ -1,5 +1,5 @@
 ---
-title: "ユーティリティリンク 概要"
+title: "ユーティリティリンク"
 category: "components"
 slug: "utility-link"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # ユーティリティリンク （ 概要 ）
 
-[2025年1月9日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：5つのユーティリティリンクが横並びになっている。](https://design.digital.go.jp/dads/images/components/utility-link/overview/utility_link_overview.png)
 
 ユーティリティリンクはふつうの横並びリンクリストに近いが、それよりもコンパクトに作られています。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                         | 状態  |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                   | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/utility-link) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ユーティリティーリンク--docs)                             | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/UtilityLink) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-utilitylink--docs)                     | 提供中 |
+
+# ユーティリティリンク （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 使い方
 
@@ -40,13 +54,3 @@ language: "ja"
 #### フッターエリアの参考例
 
 ![スクリーンショット：ユーティリティリンクの参考例。「プライバシーポリシー」「リンク・著作権について」「免責事項」「アクセス」「アクセシビリティへの対応について」の5つのリンクが横並びになっている。](https://design.digital.go.jp/dads/images/components/utility-link/overview/utility_link_example_2.png)
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                         | 状態  |
-| -------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                   | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/utility-link) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ユーティリティーリンク--docs)                             | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/UtilityLink) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-utilitylink--docs)                     | 提供中 |

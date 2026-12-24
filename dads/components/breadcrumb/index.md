@@ -1,5 +1,5 @@
 ---
-title: "パンくずナビゲーション 概要"
+title: "パンくずナビゲーション"
 category: "components"
 slug: "breadcrumb"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # パンくずナビゲーション （ 概要 ）
 
-[2026年8月19日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：パンくずナビゲーション](https://design.digital.go.jp/dads/images/components/breadcrumb/overview/breadcrumb_overview.png)
 
 パンくずナビゲーションは、ウェブサイトの階層内でユーザーの現在の位置を表示します。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                         | 状態  |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                   | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/breadcrumb)   | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-パンくずナビゲーション--docs)                             | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Breadcrumbs) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-breadcrumbs--docs)                     | 提供中 |
+
+# パンくずナビゲーション （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 使い方
 
@@ -46,13 +60,3 @@ language: "ja"
 ![スクリーンショット：ページ上部および下部に配置されているパンくずナビゲーション。上部のパンくずナビゲーションは横スクロールで表示されるよう模式的に表現されている。下部のパンくずナビゲーションは改行されている。](https://design.digital.go.jp/dads/images/components/breadcrumb/overview/breadcrumb_mobile_3.png)
 
 多くのページで長いパンくずナビゲーションが想定される場合、パンくずナビゲーションによってコンテンツを押し下げられることを防ぐため、改行無しの横スクロールによって閲覧できる仕様で実装します。ただし、横スクロールの仕様で実装した場合はページ下部、フッターエリアの上部に改行仕様のパンくずナビゲーションを配置するようにして下さい。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                         | 状態  |
-| -------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                   | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/breadcrumb)   | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-パンくずナビゲーション--docs)                             | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Breadcrumbs) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-breadcrumbs--docs)                     | 提供中 |

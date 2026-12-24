@@ -1,5 +1,5 @@
 ---
-title: "ラジオボタン 概要"
+title: "ラジオボタン"
 category: "components"
 slug: "radio"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # ラジオボタン （ 概要 ）
 
-[2025年9月10日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：未チェックおよびチェック済みのラジオボタンが、それぞれS、M、Lサイズで並んでいる](https://design.digital.go.jp/dads/images/components/radio/overview/radio_overview.png)
 
 ラジオボタンは、ユーザーが選択肢の中から1つだけを選択できるようにする場合に使用します。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                   | 状態  |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                             | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/radio)  | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ラジオボタン--docs)                            | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Radio) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-radio--docs)                     | 提供中 |
+
+# ラジオボタン （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 仕様
 
@@ -42,13 +56,3 @@ language: "ja"
 ![スクリーンショット：好きな果物をすべて選んでください。※必須。5つのラジオボタンの選択肢：いちご、もも、梨、みかん、りんご。「いちご」がチェックされている。](https://design.digital.go.jp/dads/images/components/radio/overview/radio_usage_3.png)
 
 複数回答できるような質問にはチェックボックスを使用してください。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                   | 状態  |
-| -------- | -------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                             | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/radio)  | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ラジオボタン--docs)                            | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Radio) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-radio--docs)                     | 提供中 |

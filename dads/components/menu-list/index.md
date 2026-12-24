@@ -1,5 +1,5 @@
 ---
-title: "メニューリスト 概要"
+title: "メニューリスト"
 category: "components"
 slug: "menu-list"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # メニューリスト （ 概要 ）
 
-[2025年1月9日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：メニューリストの3つのパターン。](https://design.digital.go.jp/dads/images/components/menu-list/overview/menu_list_overview.png)
 
 メニューアイテムを束ねたコンポーネントです。ローカルメニューとしてコンテンツエリアに配置したり、メニューリストボックスやメガメニューの中などに内包したりして使用します。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                      | 状態  |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/menu-list) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-メニューリスト--docs)                              | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/MenuList) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-menulist--docs)                     | 提供中 |
+
+# メニューリスト （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 使い方
 
@@ -61,13 +75,3 @@ language: "ja"
 #### ディバイダーを追加
 
 ![スクリーンショット：2つのセクションからなるメニューリストの例。各セクションはセクション名が太字で表現され、通常の項目と判別できるようになっている。セクション間にはディバイダーが配置され、セクションの区切りが明確になっている。](https://design.digital.go.jp/dads/images/components/menu-list/overview/menu_list_section_2.png)
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                      | 状態  |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/menu-list) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-メニューリスト--docs)                              | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/MenuList) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-menulist--docs)                     | 提供中 |

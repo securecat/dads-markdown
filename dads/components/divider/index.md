@@ -1,5 +1,5 @@
 ---
-title: "ディバイダー 概要"
+title: "ディバイダー"
 category: "components"
 slug: "divider"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # ディバイダー （ 概要 ）
 
-[2025年1月9日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：コンテンツを区切っているディバイダー。](https://design.digital.go.jp/dads/images/components/divider/overview/divider_overview.png)
 
 ディバイダーは、異なるセクション、コンポーネント、またはコンテンツのグループ間に設けられる視覚的な区切りです。要素間に明確な区切りを設けることで、読みやすさを向上させる役割を果たします。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                     | 状態  |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                               | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/divider)  | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ディバイダー--docs)                              | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Divider) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-divider--docs)                     | 提供中 |
+
+# ディバイダー （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 使い方
 
@@ -64,13 +78,3 @@ language: "ja"
 ![スクリーンショット：2つの複数行テキストがディバイダーで区切られている。ディバイダーの上下の余白は2em程度確保されている。](https://design.digital.go.jp/dads/images/components/divider/overview/divider_margin_3.png)
 
 余白を十分に取り、情報が二つのグループに分かれていることを明確にして可読性を高めています。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                     | 状態  |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                               | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/divider)  | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ディバイダー--docs)                              | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Divider) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-divider--docs)                     | 提供中 |

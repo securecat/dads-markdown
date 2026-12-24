@@ -1,5 +1,5 @@
 ---
-title: "チェックボックス 概要"
+title: "チェックボックス"
 category: "components"
 slug: "checkbox"
 document_type: "reference"
@@ -9,11 +9,25 @@ language: "ja"
 
 # チェックボックス （ 概要 ）
 
-[2025年9月10日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：未チェックおよびチェック済みのチェックボックスが、それぞれS、M、Lサイズで並んでいる](https://design.digital.go.jp/dads/images/components/checkbox/overview/checkbox_overview.png)
 
 チェックボックスは、複数の項目の中から複数の選択肢を選ぶことを可能にします。また、ひとつの選択肢のオン・オフの切り替えにも用いることができます。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                      | 状態  |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/checkbox)  | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-チェックボックス--docs)                             | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Checkbox) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-checkbox--docs)                     | 提供中 |
+
+# チェックボックス （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 仕様
 
@@ -43,13 +57,3 @@ language: "ja"
 ![スクリーンショット：あなたは申請者本人ですか？※必須。3つのチェックボックス選択肢：はい、いいえ、回答しない](https://design.digital.go.jp/dads/images/components/checkbox/overview/checkbox_example_2.png)
 
 単一回答を求める質問に使用しています。この場合は、ラジオボタンを使用してください。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                      | 状態  |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/checkbox)  | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-チェックボックス--docs)                             | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Checkbox) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-checkbox--docs)                     | 提供中 |

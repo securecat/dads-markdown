@@ -1,5 +1,5 @@
 ---
-title: "緊急時バナー 概要"
+title: "緊急時バナー"
 category: "components"
 slug: "emergency-banner"
 document_type: "reference"
@@ -9,13 +9,27 @@ language: "ja"
 
 # 緊急時バナー （ 概要 ）
 
-[2025年1月21日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：緊急時バナーのデスクトップ表示とモバイル表示のパターン。](https://design.digital.go.jp/dads/images/components/emergency-banner/overview/emergency_banner_overview.png)
 
 緊急時バナーは、当該ウェブサイトで本来成すべきコミュニケーションを中断してでもファーストビューを占有して注意を促すためのコンポーネントです。たとえばユーザーの生命や財産に影響をもたらすような事象が発生して直ちに知らせなければならないような緊急性の高い告知のために使用します。緊急時バナーはより迅速にメッセージを伝達するためのコンポーネントであり、最もシンプルな構造での実装ですべてのユーザーが確実に認知できることを最優先したスタイルとなっています。
 
 ※長期間にわたり掲載する必要のあるメッセージの場合は、[ノティフィケーションバナー](../notification-banner/index.md)を使用します。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                             | 状態  |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                       | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/emergency-banner) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-緊急時バナー--docs)                                      | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/EmergencyBanner) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-emergencybanner--docs)                     | 提供中 |
+
+# 緊急時バナー （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 仕様
 
@@ -122,13 +136,3 @@ language: "ja"
 ![スクリーンショット：バナーデスクリプションの内容が、見出しと箇条書きで構造化マークアップされている緊急時バナーの例。](https://design.digital.go.jp/dads/images/components/emergency-banner/overview/emergency_banner_clarified_message_example.png)
 
 簡潔明瞭に情報を伝達するためにバナーデスクリプションを構成してください。
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                             | 状態  |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                       | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/emergency-banner) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-緊急時バナー--docs)                                      | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/EmergencyBanner) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-emergencybanner--docs)                     | 提供中 |

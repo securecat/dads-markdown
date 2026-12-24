@@ -1,5 +1,5 @@
 ---
-title: "ランゲージセレクター 概要"
+title: "ランゲージセレクター"
 category: "components"
 slug: "language-selector"
 document_type: "reference"
@@ -9,9 +9,25 @@ language: "ja"
 
 # ランゲージセレクター （ 概要 ）
 
-[2025年1月9日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：ランゲージセレクターの3つのパターン。](https://design.digital.go.jp/dads/images/components/language-selector/overview/language_selector_overview.png)
+
+ランゲージセレクターは、ユーザーがコンテンツを表示するために優先言語を選択できるようにするユーザーインタフェース要素です。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                              | 状態  |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                        | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/language-selector) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ランゲージセレクター--docs)                                   | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/LanguageSelector) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-languageselector--docs)                     | 提供中 |
+
+# ランゲージセレクター （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 使い方
 
@@ -40,13 +56,3 @@ language: "ja"
 ![スクリーンショット：スタイルの異なる3つのランゲージセレクター並んでいる。左は選択中が薄青の背景色、真ん中は選択中が薄緑の背景色。右は選択中が薄灰の背景色で表現されている。いずれも、選択中の項目は太字のテキストを持ち、チェックマークのアイコンが付与されている。](https://design.digital.go.jp/dads/images/components/language-selector/overview/language_selector_style.png)
 
 角の形状の参考例／カラー使用の参考例
-
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                              | 状態  |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                                        | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/language-selector) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ランゲージセレクター--docs)                                   | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/LanguageSelector) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-languageselector--docs)                     | 提供中 |

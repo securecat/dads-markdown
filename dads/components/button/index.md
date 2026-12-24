@@ -9,11 +9,25 @@ language: "ja"
 
 # ボタン （ 概要 ）
 
-[2024年9月10日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ![スクリーンショット：横並びの3種類のボタンと、それぞれの通常、ホバー、アクティブ、フォーカス状態を縦に示すパターン例。左のボタンは通常時は青の塗りでラベルは白、ホバー時の塗りはやや暗い青でラベルは白、アクティブ時の塗りはさらに暗い青でラベルは白。真ん中のボタンは通常時は青のアウトラインとラベルで塗りは白、ホバー時の塗りは薄いライトブルーでアウトラインとラベルはやや暗い青、アクティブ時の塗りはライトブルーでアウトラインとラベルはさらに暗い青。右のボタンは通常時は塗りなしで下線が引かれた青のラベル、ホバー時の塗りは薄いライトブルーでラベルはやや暗い青、アクティブ時の塗りはライトブルーでラベルはさらに暗い青。いずれのボタンのホバー時・アクティブ時ではラベルに下線が引かれている。](https://design.digital.go.jp/dads/images/components/button/overview/button_overview.png)
 
 ボタンは、主にアクション実行またはページ遷移のためのトリガーとして使用します。画面内におけるボタンの重要度に応じて使い分け可能な複数のスタイルがあります。
+
+## 各種リソース
+
+| 種別       | リソース                                                                                                                                    | 状態  |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                              | 提供中 |
+| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/button)  | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ボタン--docs)                                | 提供中 |
+| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Button) | 提供中 |
+|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-button--docs)                     | 提供中 |
+
+# ボタン （ 使い方 ）
+
+[2026年10月21日更新](changelog.md)
 
 ## 仕様
 
@@ -183,19 +197,9 @@ LTR（Left To Right）はテキストが左から右に書かれる言語、RTL�
 
 既存システムの制約等により、どうしてもこの悪い例のように送信ボタンを無効化しなければならない場合は、送信ボタンのすぐ近くに「名前と生年月日を入力すると送信ボタンを押せるようになります」などと、やるべき作業の内容およびボタンを有効化する条件を記載してください。なお、無効ボタンにはアクセシビリティ上の問題が発生しうるため、問題を回避するように注意深く実装してください。
 
-## 各種リソース
-
-| 種別       | リソース                                                                                                                                    | 状態  |
-| -------- | --------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| デザイン     | [Figmaデザインデータ（v2） \[新規タブで開きます\]](https://www.figma.com/community/file/1377880368787735577)                                              | 提供中 |
-| HTML版実装  | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-html/tree/main/src/components/button)  | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/html/?path=/docs/components-ボタン--docs)                                | 提供中 |
-| React版実装 | [ソースコード（GitHub） \[新規タブで開きます\]](https://github.com/digital-go-jp/design-system-example-components-react/tree/main/src/components/Button) | 提供中 |
-|          | [サンプル（Storybook） \[新規タブで開きます\]](https://design.digital.go.jp/dads/react/?path=/docs/component-dads-v2-button--docs)                     | 提供中 |
-
 # ボタン （ アクセシビリティ ）
 
-[2024年9月10日更新](changelog.md)
+[2026年10月21日更新](changelog.md)
 
 ボタンにおけるアクセシビリティ観点での留意点について説明します。
 

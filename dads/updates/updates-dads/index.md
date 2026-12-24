@@ -9,6 +9,86 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年11月18日
+
+  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 004）
+
+    - 「コードスニペットの利用について」にMaterial Symbolsのアイコン素材と適用ライセンスについての記述を追加
+    - 「サードパーティライセンス」にMaterial Symbolsを追加
+
+- 2026年10月21日
+
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 003）
+
+    - 使い方ページを追加
+    - 概要にリード文を追加
+
+  - [コンポーネント：セレクトボックス ](../../components/select/index.md)（Rev 002）
+
+    - 使い方ページを追加
+    - 概要にリード文を追加
+
+  - [コンポーネント：ラジオボタン ](../../components/radio/index.md)（Rev 003）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ノティフィケーションバナー ](../../components/notification-banner/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：メニューリストボックス ](../../components/menu-list-box/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：メニューリスト ](../../components/menu-list/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ランゲージセレクター ](../../components/language-selector/index.md)（Rev 002）
+
+    - 使い方ページを追加
+    - 概要にリード文を追加
+
+  - [コンポーネント：ヘッダーコンテナ ](../../components/header-container/index.md)（Rev 003）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ハンバーガーメニューボタン ](../../components/hamburger-menu-button/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：緊急時バナー ](../../components/emergency-banner/index.md)（Rev 003）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ドロワー ](../../components/drawer/index.md)（Rev 003）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ディバイダー ](../../components/divider/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：チェックボックス ](../../components/checkbox/index.md)（Rev 003）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ボタン ](../../components/button/index.md)（Rev 005）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：パンくずナビゲーション ](../../components/breadcrumb/index.md)（Rev 003）
+
+    - 使い方ページを追加
+
+  - [コンポーネント：ユーティリティリンク ](../../components/utility-link/index.md)（Rev 002）
+
+    - 使い方ページを追加
+
 - 2026年10月14日
 
   - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](../../guidance/local-design-system/index.md)（Rev 004）
@@ -60,6 +140,10 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：テーブルコントロール ](../../components/table-control/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：タブ ](../../components/tab/index.md)（Rev 001）
 
     - 初版公開
 
@@ -132,10 +216,6 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：引用ブロック ](../../components/blockquote/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：タブ ](../../components/tab/index.md)（Rev 001）
 
     - 初版公開
 
@@ -447,10 +527,6 @@ language: "ja"
 
     - 参照ガイドラインのリンク集を加筆および構成を調整
 
-  - [コンポーネント：ユーティリティリンク ](../../components/utility-link/index.md)（Rev 001）
-
-    - 初版公開
-
   - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
 
     - 初版公開
@@ -464,6 +540,10 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：ノティフィケーションバナー ](../../components/notification-banner/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 001）
 
     - 初版公開
 
@@ -511,7 +591,7 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 001）
+  - [コンポーネント：ユーティリティリンク ](../../components/utility-link/index.md)（Rev 001）
 
     - 初版公開
 
@@ -587,13 +667,13 @@ language: "ja"
 
 - 2024年5月30日
 
-  - [リソース ](../../resources/index.md)（Rev 001）
-
-    - 初版公開
-
   - [ウェブアクセシビリティ ](../../webaccessibility/index.md)（Rev 001）
 
     - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
+
+  - [リソース ](../../resources/index.md)（Rev 001）
+
+    - 初版公開
 
   - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
@@ -639,11 +719,11 @@ language: "ja"
 
     - 初版公開
 
-  - [基本デザイン：角の形状 ](../../foundations/corner-shapes/index.md)（Rev 001）
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
 
     - 初版公開
 
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
+  - [基本デザイン：角の形状 ](../../foundations/corner-shapes/index.md)（Rev 001）
 
     - 初版公開
 

@@ -53,7 +53,7 @@ language: "ja"
 
 ### サイズ
 
-![スクリーンショット：入力フィールドサイズの種類を示す例。左から Large、Medium、Smallのサイズの入力フィールドが並んでいる。Largeは高さ56px、Mediumは高さ48px、Smallは高さ36px。](https://design.digital.go.jp/dads/images/components/input-text/usage/input_text_sizes.png)
+![スクリーンショット：入力フィールドサイズの種類を示す例。左から Large、Medium、Smallのサイズの入力フィールドが並んでいる。Largeは高さ56px、Mediumは高さ48px、Smallは高さ40px。](https://design.digital.go.jp/dads/images/components/input-text/usage/input_text_sizes.png)
 
 周囲のUI密度に応じた適切なサイズを使用してください。
 
