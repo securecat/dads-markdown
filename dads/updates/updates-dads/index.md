@@ -9,6 +9,92 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年9月9日
+
+  - [コンポーネント：目次 ](../../components/toc/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：テーブルコントロール ](../../components/table-control/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：タブ ](../../components/tab/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：スイッチ ](../../components/switch/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ステップナビゲーション ](../../components/step-navigation/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：検索ボックス ](../../components/search-box/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：スクロールトップボタン ](../../components/scroll-top-button/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：リソースリスト ](../../components/resource-list/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：プログレスインジケーター ](../../components/progress-indicator/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ページナビゲーション ](../../components/page-navigation/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：注釈ブロック ](../../components/notice-block/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：モーダルダイアログ ](../../components/modal-dialog/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：メガメニュー ](../../components/mega-menu/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：画像 ](../../components/image/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：水平メニュー ](../../components/horizontal-menu/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：説明リスト ](../../components/description-list/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：コンボボックス ](../../components/combobox/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：チップタグ ](../../components/chip-tag/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：チップラベル ](../../components/chip-label/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ボトムナビゲーション ](../../components/bottom-navigation/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：引用ブロック ](../../components/blockquote/index.md)（Rev 001）
+
+    - 初版公開
+
 - 2026年8月19日
 
   - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 002）
@@ -60,10 +146,6 @@ language: "ja"
     - ドキュメント（Markdown）への言及を加筆
 
 - 2026年5月27日
-
-  - [コンポーネント：水平メニュー ](../../components/horizontal-menu/index.md)（Rev 001）
-
-    - グローバルメニューを水平メニューに名称変更
 
   - [コンポーネント：ヘッダーコンテナ ](../../components/header-container/index.md)（Rev 002）
 
@@ -131,15 +213,6 @@ language: "ja"
 
     - 「JIS X 8341-3:2016、WCAG、WAI-ARIA等の各ガイドライン」の項におけるリストから、WCAG 2.0勧告およびWCAG 2.1勧告のリンクを削除（このふたつの内容はWCAG 2.2勧告に包含されるため、最新であるWCAG 2.2勧告のみのリンクとした。ただし、WCAG 2.0はJIS X 8341-3:2016と直接互換する勧告、WCAG 2.1は達成基準4.1.1を含む最新の勧告という観点から、参照先ガイドラインとしてはリンク無しでリスト内に存続）
 
-  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 003）
-
-    - リンクテキストのActiveカラーをOrange-700からOrange-800へ修正。テキストのコントラスト要件を満たしていなかったため
-
-  - [基本デザイン：エレベーション ](../../foundations/elevation/index.md)（Rev 002）
-
-    - ドロップシャドウではコントラスト比を確保できないことを加筆
-    - 強制カラーモードを考慮し、オーバーレイシェード上の要素にボーダーをつけることを加筆
-
   - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 003）
 
     - デスクリプションを修正
@@ -149,6 +222,15 @@ language: "ja"
     - 日付ピッカーは入力フィールドおよびカレンダーの組み合わせであることを明確にし、各ページに反映
 
     - 「コンポーネント要素」の入力フィールドの説明からエラー時を別項目に分割
+
+  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 003）
+
+    - リンクテキストのActiveカラーをOrange-700からOrange-800へ修正。テキストのコントラスト要件を満たしていなかったため
+
+  - [基本デザイン：エレベーション ](../../foundations/elevation/index.md)（Rev 002）
+
+    - ドロップシャドウではコントラスト比を確保できないことを加筆
+    - 強制カラーモードを考慮し、オーバーレイシェード上の要素にボーダーをつけることを加筆
 
 - 2025年9月10日
 
@@ -277,13 +359,13 @@ language: "ja"
 
 - 2025年4月23日
 
-  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 007）
-
-    - Displayテキストスタイルに太さレベルBを追加
-
   - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 001）
 
     - 初版公開
+
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 007）
+
+    - Displayテキストスタイルに太さレベルBを追加
 
 - 2025年3月26日
 
@@ -321,11 +403,11 @@ language: "ja"
 
     - 参照ガイドラインのリンク集を加筆および構成を調整
 
-  - [コンポーネント：ユーティリティリンク ](../../components/utility-link/index.md)（Rev 001）
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
 
     - 初版公開
 
-  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
+  - [コンポーネント：ユーティリティリンク ](../../components/utility-link/index.md)（Rev 001）
 
     - 初版公開
 
@@ -469,15 +551,11 @@ language: "ja"
 
     - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
 
-  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
-
-    - 初版公開
-
   - [はじめに：はじめて本ウェブサイトを見る方へ ](../../introduction/about/index.md)（Rev 001）
 
     - 初版公開
 
-  - [ガイダンス：スタイルガイド ](../../guidance/style-guides/index.md)（Rev 001）
+  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
     - 初版公開
 
@@ -493,6 +571,14 @@ language: "ja"
 
     - 初版公開
 
+  - [ガイダンス：スタイルガイド ](../../guidance/style-guides/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ボタン ](../../components/button/index.md)（Rev 001）
+
+    - 初版公開
+
   - [基本デザイン：余白 ](../../foundations/spacing/index.md)（Rev 001）
 
     - 初版公開
@@ -501,11 +587,11 @@ language: "ja"
 
     - 初版公開
 
-  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
+  - [基本デザイン：レイアウト ](../../foundations/layout/index.md)（Rev 001）
 
     - 初版公開
 
-  - [基本デザイン：レイアウト ](../../foundations/layout/index.md)（Rev 001）
+  - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
 
     - 初版公開
 
@@ -518,9 +604,5 @@ language: "ja"
     - 初版公開
 
   - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：ボタン ](../../components/button/index.md)（Rev 001）
 
     - 初版公開

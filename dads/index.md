@@ -7,7 +7,7 @@ source_url: "https://design.digital.go.jp/dads/"
 language: "ja"
 ---
 
-# デジタル庁デザインシステムβ版 v2.17.1
+# デジタル庁デザインシステムβ版 v2.18.0
 
 ようこそデジタル庁デザインシステムへ
 
@@ -19,21 +19,17 @@ language: "ja"
 
 - デザインシステム本体
 
-  本ウェブサイトです。「β版」はリビングスタンダードであることを示しています。本デザインシステムの使い方、基本デザインやコンポーネントの仕様、ガイドライン、作例、アクセシビリティのドキュメントなどが含まれます。本ウェブサイト上のコンテンツとして提供するほか、Markdownで一式を提供しておりダウンロードして利用いただけます。
+  本ウェブサイトです。「β版」はリビングスタンダードであることを示しています。本デザインシステムの使い方、基本デザインやコンポーネントの仕様、ガイドライン、作例、アクセシビリティのドキュメントなどが含まれます。
 
-- デザインデータ（Figma）v2系
+- [デザインデータ（Figma）](https://www.figma.com/community/file/1377880368787735577)
 
-  [v2.0.0以降のFigmaファイル \[新規タブで開きます\] ](https://www.figma.com/community/file/1377880368787735577)です。本ウェブサイトのガイドラインに対応したデザインデータです。Figma Communityから取得できます。
+  本ウェブサイトのガイドラインに対応したデザインデータです。Figma Communityから取得できます。
 
-- デザインデータ（Figma）v1系
+- [コードスニペット](resources/index.md#h2-%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B9%E3%83%8B%E3%83%9A%E3%83%83%E3%83%88%EF%BC%88HTML%E7%89%88/React%E7%89%88%EF%BC%89)
 
-  v1.x系統のFigmaファイルは以前のバージョンです。v1.x系統のガイドラインやコンポーネントは今後、順次v2系統に置き換えられます。
+  デザイントークンやサンプルコードです。GitHubとStorybookに展開しています。
 
-- コードスニペット
-
-  デザイントークンやサンプルコードです。GitHubに展開します。
-
-- イラストレーション・アイコン素材
+- [イラストレーション・アイコン素材](resources/index.md#h2-%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E7%B4%A0%E6%9D%90)
 
   行政手続きの説明コンテンツ等での使用を念頭に置いて作られたグラフィック素材です。
 
@@ -48,53 +44,133 @@ language: "ja"
 - ### [コンポーネント](components/index.md)
   [ボタンやリスト等、画面を構成する情報は、様々なUIコンポーネントの形で利用者に情報の意味と操作方法を伝えます。](components/index.md)
 - ### [リソース](resources/index.md)
-  [デジタル庁デザインシステムに付随する資料やデータ等です。](resources/index.md)
+  [デジタル庁デザインシステムに付随する資料やデータ等です。また、本ウェブサイトのコンテンツ全体をMarkdownでも提供しています。](resources/index.md)
 
 ## お知らせ
 
 ### [ドキュメント](updates/updates-dads/index.md)
 
-- 2026年8月19日
+- 2026年9月9日
 
-  - [ガイダンス：デザインシステムとは ](guidance/design-system/index.md)（Rev 002）
+  - [コンポーネント：テーブルコントロール ](components/table-control/index.md)（Rev 001）
 
-    - β版表示についての言及を追記
+    - 初版公開
 
-  - [コンポーネント：パンくずナビゲーション ](components/breadcrumb/index.md)（Rev 002）
+  - [コンポーネント：タブ ](components/tab/index.md)（Rev 001）
 
-    - パンくずリスト→パンくずナビゲーションに名称変更
+    - 初版公開
+
+  - [コンポーネント：スイッチ ](components/switch/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ステップナビゲーション ](components/step-navigation/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：検索ボックス ](components/search-box/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：スクロールトップボタン ](components/scroll-top-button/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：リソースリスト ](components/resource-list/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：プログレスインジケーター ](components/progress-indicator/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ページナビゲーション ](components/page-navigation/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：注釈ブロック ](components/notice-block/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：モーダルダイアログ ](components/modal-dialog/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：メガメニュー ](components/mega-menu/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：画像 ](components/image/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：水平メニュー ](components/horizontal-menu/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：説明リスト ](components/description-list/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：コンボボックス ](components/combobox/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：チップタグ ](components/chip-tag/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：チップラベル ](components/chip-label/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：ボトムナビゲーション ](components/bottom-navigation/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：引用ブロック ](components/blockquote/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：目次 ](components/toc/index.md)（Rev 001）
+
+    - 初版公開
 
 ### [デザインデータ](updates/updates-design/index.md)
 
-- 2026年8月19日
+- 2026年9月9日
 
-  デザインデータ（Figma）v2.17.1を公開しました。
+  デザインデータ（Figma）v2.18.0を公開しました。
 
-  v2.17.1の更新内容
+  v2.18.0の更新内容
 
-  - コンポーネント：パンくずナビゲーション
+  - メガメニュー
 
-    - パンくずリストからパンくずナビゲーションに名称を変更
+    - 初版公開
 
-  [ 「v2.17.1の更新内容」の先頭に戻る](#v2.17.1-details)
+  - モーダルダイアログ
+
+    - 作例を修正
+
+  [ 「v2.18.0の更新内容」の先頭に戻る](#v2.18.0-details)
 
 ### [コードスニペット](updates/updates-code-snippet/index.md)
 
-- 2026年8月19日
+- 2026年9月9日
 
-  - HTML版：パンくずナビゲーション
+  - React版：スイッチ
 
-    - パンくずリストからパンくずナビゲーションに名称を変更
-    - マークアップを`<ol>`から`<p>`に変更
+    - 新規追加
 
-  - React版：パンくずナビゲーション
+  - React版：ページナビゲーション
 
-    - パンくずリストからパンくずナビゲーションに名称を変更
-    - マークアップを`<ol>`から`<p>`に変更
+    - 新規追加
+
+  - React版：その他
+
+    - v1コンポーネントを削除
 
 ### [その他](updates/updates-misc/index.md)
 
-- 2026年8月19日
-
-  - 「デジタル庁デザインシステムの構成」のデザインシステム本体に、β版表示についての言及を追記
+- 2026年9月9日
   - 本ウェブサイトのMarkdownファイル一式を更新しました。

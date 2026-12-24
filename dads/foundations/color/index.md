@@ -113,7 +113,7 @@ language: "ja"
 
 フォーカスインジケーターのカラーです。Yellow-300とBlackの2重構造をもち視認性を確実にします。いかなる場合も変更してはいけません。
 
-![スクリーンショット：フォーカスイジケーターの組み合わせ。黄色のカラーチップと黒のカラーチップ](https://design.digital.go.jp/dads/images/foundations/color/overview/focus_color.png)
+![スクリーンショット：フォーカスインジケーターの組み合わせ。黄色のカラーチップと黒のカラーチップ](https://design.digital.go.jp/dads/images/foundations/color/overview/focus_color.png)
 
 ### 検索ハイライトカラー
 

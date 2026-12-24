@@ -19,10 +19,6 @@ language: "ja"
 
 デザインシステム本体のデザインデータをv2系統のバージョンで提供しています。デザインデータ（Figma）はFigma Community上にありますので、取得のためにはFigmaの会員登録（無料）が必要です。v1系統のデザインデータは、今後はエラー修正のみの更新となります。
 
-#### \[インフォメーション]ガイドラインについて
-
-本ウェブサイトでガイドラインが準備中のものは、v1系統のデザインデータ内に包含されたガイドラインを参照してください。コンポーネントには互換性があります。
-
 ## コードスニペット（HTML版/React版）
 
 - [コードスニペット（HTML版）GitHubリポジトリ](https://github.com/digital-go-jp/design-system-example-components-html)
@@ -34,7 +30,7 @@ language: "ja"
 
 ## ドキュメント・アクセシビリティガイドライン（Markdown）
 
-- [デジタル庁デザインシステムβ版サイト ドキュメント（Markdown）2026年8月19日版](https://design.digital.go.jp/dads/dads-markdown-20260819.zip)
+- [デジタル庁デザインシステムβ版サイト ドキュメント（Markdown）2026年9月9日版](https://design.digital.go.jp/dads/dads-markdown-20260909.zip)
 
 デザインシステム本体（本ウェブサイト）を構成する全てのドキュメント・アクセシビリティガイドラインをMarkdown形式で提供しています。
 
