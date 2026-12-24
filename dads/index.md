@@ -127,7 +127,7 @@ language: "ja"
 
 ### [その他](updates/updates-misc/index.md)
 
-- 2026年12月23日
+- 2026年12月24日
   - 本ウェブサイトのMarkdownファイル一式を更新しました。
 
 ## 採用情報
