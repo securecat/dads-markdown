@@ -9,27 +9,29 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年10月13日
+
+  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](../../guidance/local-design-system/index.md)（Rev 003）
+
+    - 説明文の一部を画像キャプションでの表現に変更
+
 - 2026年10月8日
 
-  - [ガイダンス：ローカルデザインシステム ](../../guidance/local-design-system/index.md)（Rev 002）
+  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](../../guidance/local-design-system/index.md)（Rev 002）
 
     - ページ名を「スタイルガイド」から「ローカルデザインシステム（スタイルガイド）」に変更
     - ローカルデザインシステムの解説を追加
     - プラットフォーム型デザインシステムの説明を「デザインシステムとは」のページに移動
 
-  - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 003）
-
-    - 「プラットフォーム型デザインシステムとしてのデジタル庁デザインシステム」を追加
-
   - [ガイダンス：使い方 ](../../guidance/how-to-use/index.md)（Rev 002）
 
     - 「スタイルガイドを作る」を「ローカルデザインシステムを作る」に変更
 
+  - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 003）
+
+    - 「プラットフォーム型デザインシステムとしてのデジタル庁デザインシステム」を追加
+
 - 2026年9月9日
-
-  - [コンポーネント：目次 ](../../components/toc/index.md)（Rev 001）
-
-    - 初版公開
 
   - [コンポーネント：テーブルコントロール ](../../components/table-control/index.md)（Rev 001）
 
@@ -108,6 +110,10 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：引用ブロック ](../../components/blockquote/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：目次 ](../../components/toc/index.md)（Rev 001）
 
     - 初版公開
 
@@ -205,10 +211,6 @@ language: "ja"
 
 - 2025年12月24日
 
-  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 002）
-
-    - エラーテキストと文字数カウンターのレイアウトを変更
-
   - [コンポーネント：ファイルアップロード／ドロップエリア ](../../components/file-upload/index.md)（Rev 001）
 
     - 初版公開
@@ -216,6 +218,10 @@ language: "ja"
   - [コンポーネント：カルーセル ](../../components/carousel/index.md)（Rev 001）
 
     - 初版公開
+
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 002）
+
+    - エラーテキストと文字数カウンターのレイアウトを変更
 
 - 2025年12月10日
 
@@ -229,14 +235,14 @@ language: "ja"
 
     - 「JIS X 8341-3:2016、WCAG、WAI-ARIA等の各ガイドライン」の項におけるリストから、WCAG 2.0勧告およびWCAG 2.1勧告のリンクを削除（このふたつの内容はWCAG 2.2勧告に包含されるため、最新であるWCAG 2.2勧告のみのリンクとした。ただし、WCAG 2.0はJIS X 8341-3:2016と直接互換する勧告、WCAG 2.1は達成基準4.1.1を含む最新の勧告という観点から、参照先ガイドラインとしてはリンク無しでリスト内に存続）
 
-  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 003）
-
-    - リンクテキストのActiveカラーをOrange-700からOrange-800へ修正。テキストのコントラスト要件を満たしていなかったため
-
   - [基本デザイン：エレベーション ](../../foundations/elevation/index.md)（Rev 002）
 
     - ドロップシャドウではコントラスト比を確保できないことを加筆
     - 強制カラーモードを考慮し、オーバーレイシェード上の要素にボーダーをつけることを加筆
+
+  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 003）
+
+    - リンクテキストのActiveカラーをOrange-700からOrange-800へ修正。テキストのコントラスト要件を満たしていなかったため
 
   - [コンポーネント：日付ピッカー／カレンダー ](../../components/date-picker/index.md)（Rev 003）
 
@@ -423,10 +429,6 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
-
-    - 初版公開
-
   - [コンポーネント：セレクトボックス ](../../components/select/index.md)（Rev 001）
 
     - 初版公開
@@ -484,6 +486,10 @@ language: "ja"
     - 初版公開
 
   - [コンポーネント：パンくずナビゲーション ](../../components/breadcrumb/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [コンポーネント：テキストエリア ](../../components/textarea/index.md)（Rev 001）
 
     - 初版公開
 
@@ -575,7 +581,11 @@ language: "ja"
 
     - 初版公開
 
-  - [ガイダンス：ローカルデザインシステム ](../../guidance/local-design-system/index.md)（Rev 001）
+  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](../../guidance/local-design-system/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [ガイダンス：使い方 ](../../guidance/how-to-use/index.md)（Rev 001）
 
     - 初版公開
 
@@ -587,19 +597,7 @@ language: "ja"
 
     - 初版公開
 
-  - [ガイダンス：使い方 ](../../guidance/how-to-use/index.md)（Rev 001）
-
-    - 初版公開
-
   - [基本デザイン：タイポグラフィ ](../../foundations/typography/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [基本デザイン：余白 ](../../foundations/spacing/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 001）
 
     - 初版公開
 
@@ -616,6 +614,14 @@ language: "ja"
     - 初版公開
 
   - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [基本デザイン：余白 ](../../foundations/spacing/index.md)（Rev 001）
+
+    - 初版公開
+
+  - [基本デザイン：リンクテキスト ](../../foundations/link-text/index.md)（Rev 001）
 
     - 初版公開
 

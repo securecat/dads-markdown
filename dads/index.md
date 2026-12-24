@@ -50,21 +50,11 @@ language: "ja"
 
 ### [ドキュメント](updates/updates-dads/index.md)
 
-- 2026年10月8日
+- 2026年10月13日
 
-  - [ガイダンス：ローカルデザインシステム ](guidance/local-design-system/index.md)（Rev 002）
+  - [ガイダンス：ローカルデザインシステム（スタイルガイド） ](guidance/local-design-system/index.md)（Rev 003）
 
-    - ページ名を「スタイルガイド」から「ローカルデザインシステム（スタイルガイド）」に変更
-    - ローカルデザインシステムの解説を追加
-    - プラットフォーム型デザインシステムの説明を「デザインシステムとは」のページに移動
-
-  - [ガイダンス：使い方 ](guidance/how-to-use/index.md)（Rev 002）
-
-    - 「スタイルガイドを作る」を「ローカルデザインシステムを作る」に変更
-
-  - [ガイダンス：デザインシステムとは ](guidance/design-system/index.md)（Rev 003）
-
-    - 「プラットフォーム型デザインシステムとしてのデジタル庁デザインシステム」を追加
+    - 説明文の一部を画像キャプションでの表現に変更
 
 ### [デザインデータ](updates/updates-design/index.md)
 
@@ -102,5 +92,5 @@ language: "ja"
 
 ### [その他](updates/updates-misc/index.md)
 
-- 2026年10月8日
+- 2026年10月13日
   - 本ウェブサイトのMarkdownファイル一式を更新しました。

@@ -17,5 +17,5 @@ language: "ja"
   [ロール別のデジタル庁デザインシステムの使い方を紹介します。](how-to-use/index.md)
 - ### [アクセシビリティ](accessibility/index.md)
   [デジタル庁デザインシステムがアクセシビリティを最優先事項として掲げる根拠を示します。](accessibility/index.md)
-- ### [ローカルデザインシステム](local-design-system/index.md)
+- ### [ローカルデザインシステム（スタイルガイド）](local-design-system/index.md)
   [デジタル庁デザインシステムからローカルデザインシステムを作成する方法を説明します。](local-design-system/index.md)

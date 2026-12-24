@@ -1,5 +1,5 @@
 ---
-title: "ローカルデザインシステム 更新履歴"
+title: "ローカルデザインシステム（スタイルガイド） 更新履歴"
 category: "guidance"
 slug: "local-design-system"
 document_type: "changelog"
@@ -7,9 +7,15 @@ source_url: "https://design.digital.go.jp/dads/guidance/local-design-system/chan
 language: "ja"
 ---
 
-# ローカルデザインシステム （ 更新履歴 ）
+# ローカルデザインシステム（スタイルガイド） （ 更新履歴 ）
 
-[ガイダンス：ローカルデザインシステムへ戻る](index.md)
+[ガイダンス：ローカルデザインシステム（スタイルガイド）へ戻る](index.md)
+
+## Rev 003
+
+2026年10月13日
+
+- 説明文の一部を画像キャプションでの表現に変更
 
 ## Rev 002
 
