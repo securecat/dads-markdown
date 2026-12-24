@@ -50,67 +50,11 @@ language: "ja"
 
 ### [ドキュメント](updates/updates-dads/index.md)
 
-- 2026年12月23日
+- 2026年12月24日
 
-  - [ウェブアクセシビリティ ](webaccessibility/index.md)（Rev 004）
+  - [基本デザイン：代替テキスト ](foundations/alt-text/index.md)（Rev 002）
 
-    - 2026年12月のウェブアクセシビリティ検証結果を公開
-
-  - [基本デザイン：タイポグラフィ ](foundations/typography/index.md)（Rev 009）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [基本デザイン：代替テキスト ](foundations/alt-text/index.md)（Rev 001）
-
-    - 初版公開
-
-  - [コンポーネント：テキストエリア ](components/textarea/index.md)（Rev 005）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：ステップ表示 ](components/step-navigation/index.md)（Rev 003）
-
-    - コンポーネント名を「ステップナビゲーション」から「ステップ表示」に変更
-
-  - [コンポーネント：ラジオボタン ](components/radio/index.md)（Rev 005）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：モバイルメニュー ](components/mobile-menu/index.md)（Rev 004）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：インプットテキスト ](components/input-text/index.md)（Rev 004）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：ヘッダーコンテナ ](components/header-container/index.md)（Rev 005）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：ハンバーガーメニューボタン ](components/hamburger-menu-button/index.md)（Rev 004）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：ファイルアップロード／ドロップエリア ](components/file-upload/index.md)（Rev 004）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：ディバイダー ](components/divider/index.md)（Rev 004）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：日付ピッカー／カレンダー ](components/date-picker/index.md)（Rev 005）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：ボタン ](components/button/index.md)（Rev 007）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
-
-  - [コンポーネント：パンくずナビゲーション ](components/breadcrumb/index.md)（Rev 005）
-
-    - ガイドライン文章の言い回しを修正（主旨・内容に変更はありません）
+    - 「代替テキストとは」セクションの文章を調整
 
 ### [デザインデータ](updates/updates-design/index.md)
 
