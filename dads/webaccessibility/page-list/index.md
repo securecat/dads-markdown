@@ -18,7 +18,7 @@ language: "ja"
 ### ウェブページ一式を代表するウェブページ（25ページ）
 
 - トップページ\
-  [https://design.digital.go.jp/dads/](../../home.md)
+  [https://design.digital.go.jp/dads/](../../index.md)
 - 基本デザイン\
   [https://design.digital.go.jp/dads/foundations/](../../foundations/index.md)
 - タイポグラフィ\

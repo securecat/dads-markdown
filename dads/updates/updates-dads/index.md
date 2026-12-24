@@ -9,6 +9,12 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年7月14日
+
+  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 002）
+
+    - ドキュメント（Markdown）への言及を加筆
+
 - 2026年5月27日
 
   - [コンポーネント：水平メニュー ](../../components/horizontal-menu/index.md)（Rev 001）
@@ -291,11 +297,11 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：メニューリストボックス ](../../components/menu-list-box/index.md)（Rev 001）
+  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 001）
 
     - 初版公開
 
-  - [コンポーネント：モバイルメニュー ](../../components/mobile-menu/index.md)（Rev 001）
+  - [コンポーネント：メニューリストボックス ](../../components/menu-list-box/index.md)（Rev 001）
 
     - 初版公開
 
@@ -323,11 +329,11 @@ language: "ja"
 
     - 初版公開
 
-  - [コンポーネント：ディバイダー ](../../components/divider/index.md)（Rev 001）
+  - [コンポーネント：ドロワー ](../../components/drawer/index.md)（Rev 001）
 
     - 初版公開
 
-  - [コンポーネント：ドロワー ](../../components/drawer/index.md)（Rev 001）
+  - [コンポーネント：ディバイダー ](../../components/divider/index.md)（Rev 001）
 
     - 初版公開
 
@@ -419,11 +425,11 @@ language: "ja"
 
     - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
 
-  - [はじめに：はじめて本ウェブサイトを見る方へ ](../../introduction/about/index.md)（Rev 001）
+  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
     - 初版公開
 
-  - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
+  - [はじめに：はじめて本ウェブサイトを見る方へ ](../../introduction/about/index.md)（Rev 001）
 
     - 初版公開
 
@@ -463,11 +469,11 @@ language: "ja"
 
     - 初版公開
 
-  - [基本デザイン：角の形状 ](../../foundations/corner-shapes/index.md)（Rev 001）
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
 
     - 初版公開
 
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
+  - [基本デザイン：角の形状 ](../../foundations/corner-shapes/index.md)（Rev 001）
 
     - 初版公開
 

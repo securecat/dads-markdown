@@ -16,7 +16,7 @@ language: "ja"
 ## 試験実施ページリスト
 
 - トップページ\
-  [https://design.digital.go.jp/](../../home.md)
+  [https://design.digital.go.jp/](../../index.md)
 - はじめに\
   [https://design.digital.go.jp/introduction/](../../introduction/index.md)
 - はじめて本ウェブサイトを見る方へ\
