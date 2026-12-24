@@ -9,7 +9,7 @@ language: "ja"
 
 # 水平メニュー （ 概要 ）
 
-[2026年10月14日更新](changelog.md)
+[2026年11月27日更新](changelog.md)
 
 ## \[インフォメーション]名称変更について
 
@@ -53,6 +53,8 @@ language: "ja"
 
 ## 関連コンポーネント
 
+- [メガメニュー](../mega-menu/index.md)
+- [メニューリストボックス](../menu-list-box/index.md)
 - [ハンバーガーメニューボタン](../hamburger-menu-button/index.md)
 - [モバイルメニュー](../mobile-menu/index.md)
 - [メニューリスト](../menu-list/index.md)

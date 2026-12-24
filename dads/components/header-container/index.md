@@ -9,12 +9,32 @@ language: "ja"
 
 # ヘッダーコンテナ （ 概要 ）
 
-[2026年10月21日更新](changelog.md)
+[2026年11月27日更新](changelog.md)
 
 ![スクリーンショット：ヘッダーコンテナの3つのパターン。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_overview.png)
 
 ヘッダーコンテナは、ヘッダーに含まれるアイテムとして使う、さまざまなコンポーネントが内包されます。\
 多くのコンポーネントを格納可能であるため、エリアで区切って示しています。
+
+## ユースケース
+
+- ヘッダー内にさまざまなアイテムを配置するとき
+
+  ヘッダー内を複数のエリアで区切り、ロゴ、水平メニュー、ユーティリティリンク、ランゲージセレクター、検索ボックスなどのコンポーネントを配置します。画面幅に応じて、ワイド、ミディアム、コンパクトの構成があります。
+
+## 注意が必要なケース
+
+- 画面幅が狭いときは、ハンバーガーメニューボタンを使う
+
+  水平メニューを置けるのは、ワイドだけです。ミディアムとコンパクトでは、ハンバーガーメニューボタンで開閉するモバイルメニューを使用します。詳しくは[使い方](index.md)を参照してください。
+
+## 関連コンポーネント
+
+- [ユーティリティリンク](../utility-link/index.md)
+- [ランゲージセレクター](../language-selector/index.md)
+- [検索ボックス](../search-box/index.md)
+- [水平メニュー](../horizontal-menu/index.md)
+- [ハンバーガーメニューボタン](../hamburger-menu-button/index.md)
 
 ## 各種リソース
 
@@ -28,7 +48,7 @@ language: "ja"
 
 # ヘッダーコンテナ （ 使い方 ）
 
-[2026年10月21日更新](changelog.md)
+[2026年11月27日更新](changelog.md)
 
 ## 仕様
 
@@ -40,7 +60,7 @@ language: "ja"
 
 #### スリム
 
-![スクリーンショット：フル幅のヘッダーコンテナの例。①ロゴが左部にある。②ヘッダーコンテナアイテムが右部にある。③水平メニューがロゴのヘッダーコンテナアイテムの間を埋めるように配置されている。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_wide_slim.png)
+![スクリーンショット：スリム幅のヘッダーコンテナの例。①ロゴが左部にある。②ヘッダーコンテナアイテムが右部にある。③水平メニューがロゴとヘッダーコンテナアイテムの間を埋めるように配置されている。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_wide_slim.png)
 
 ### ミディアム
 
@@ -50,9 +70,9 @@ language: "ja"
 
 ### コンパクト
 
-![スクリーンショット：スリム幅のヘッダーコンテナの例。①ロゴが左部にある。④ハンバーガーメニューボタンが右端にある。②ヘッダーコンテナアイテムがハンバーガーメニューボタンの左部に配置されている。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_compact_1.png)
+![スクリーンショット：コンパクト幅のヘッダーコンテナの例。①ロゴが左部にある。④ハンバーガーメニューボタンが右端にある。②ヘッダーコンテナアイテムがハンバーガーメニューボタンの左部に配置されている。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_compact_1.png)
 
-![スクリーンショット：スリム幅のヘッダーコンテナの例。①ロゴが左部にある。④ハンバーガーメニューボタンが右端に配置されている。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_compact_2.png)
+![スクリーンショット：コンパクト幅のヘッダーコンテナの例。①ロゴが左部にある。④ハンバーガーメニューボタンが右端に配置されている。](https://design.digital.go.jp/dads/images/components/header-container/overview/header_container_compact_2.png)
 
 - ①ロゴ
 

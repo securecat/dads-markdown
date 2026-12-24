@@ -9,7 +9,7 @@ language: "ja"
 
 # ディスクロージャー （ 概要 ）
 
-[2026年7月22日更新](changelog.md)
+[2026年11月27日更新](changelog.md)
 
 ![スクリーンショット：閉じた状態と開いた状態のディスクロージャー。](https://design.digital.go.jp/dads/images/components/disclosure/overview/disclosure_overview.png)
 
@@ -42,6 +42,10 @@ language: "ja"
 
   ディスクロージャーはセクション内の一部を折りたたみ可能にするコンポーネントです。セクション全体を折りたたむ場合はアコーディオンを使用してください。
 
+## 関連コンポーネント
+
+- [アコーディオン](../accordion/index.md)
+
 ## 各種リソース
 
 | 種別       | リソース                                                                                                                                        | 状態  |
@@ -54,7 +58,7 @@ language: "ja"
 
 # ディスクロージャー （ 使い方 ）
 
-[2026年7月22日更新](changelog.md)
+[2026年11月27日更新](changelog.md)
 
 ## コンポーネント要素
 
