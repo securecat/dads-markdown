@@ -9,6 +9,22 @@ language: "ja"
 
 # お知らせ （ ドキュメント ）
 
+- 2026年7月22日
+
+  - [コンポーネント：ディスクロージャー ](../../components/disclosure/index.md)（Rev 002）
+
+    - 「注意が必要なケース」を加筆修正（修正の意図：ユーザー数の大小を根拠に、重要か否かの判断をしてはならないため）
+
+      > 内容が~~多くのユーザーにとって~~重要なときにディスクロージャーを使ってはいけません
+
+  - [アコーディオン ](../../components/accordion/index.md)（Rev 002）
+
+    - 「注意が必要なケース」を加筆修正（修正の意図：ユーザー数の大小を根拠に、重要か否かの判断をしてはならないため。および、日本語文章の調整）
+
+      > 内容が~~多くのユーザーにとって~~重要なときにアコーディオンを使っていけません
+      >
+      > 折りたたまれている~~内容の~~ほうに重要な情報が含まれるような使い方をしないでください。原則として、重要な情報は最初から隠さずに表示するようにします。
+
 - 2026年7月14日
 
   - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 002）
@@ -417,13 +433,13 @@ language: "ja"
 
 - 2024年5月30日
 
-  - [リソース ](../../resources/index.md)（Rev 001）
-
-    - 初版公開
-
   - [ウェブアクセシビリティ ](../../webaccessibility/index.md)（Rev 001）
 
     - ウェブアクセシビリティ方針を策定し公開。また公開時点でのウェブアクセシビリティ検証結果を公開
+
+  - [リソース ](../../resources/index.md)（Rev 001）
+
+    - 初版公開
 
   - [はじめに：利用上の注意事項 ](../../introduction/notices/index.md)（Rev 001）
 
@@ -441,11 +457,11 @@ language: "ja"
 
     - 初版公開
 
-  - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 001）
+  - [ガイダンス：アクセシビリティ ](../../guidance/accessibility/index.md)（Rev 001）
 
     - 初版公開
 
-  - [ガイダンス：アクセシビリティ ](../../guidance/accessibility/index.md)（Rev 001）
+  - [ガイダンス：デザインシステムとは ](../../guidance/design-system/index.md)（Rev 001）
 
     - 初版公開
 
@@ -469,11 +485,11 @@ language: "ja"
 
     - 初版公開
 
-  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
+  - [基本デザイン：角の形状 ](../../foundations/corner-shapes/index.md)（Rev 001）
 
     - 初版公開
 
-  - [基本デザイン：角の形状 ](../../foundations/corner-shapes/index.md)（Rev 001）
+  - [基本デザイン：カラー ](../../foundations/color/index.md)（Rev 001）
 
     - 初版公開
 
