@@ -52,6 +52,10 @@ language: "ja"
 
 - 2026年12月24日
 
+  - [はじめに：利用上の注意事項 ](introduction/notices/index.md)（Rev 005）
+
+    - 「商標について」を追加
+
   - [基本デザイン：代替テキスト ](foundations/alt-text/index.md)（Rev 002）
 
     - 「代替テキストとは」セクションの文章を調整
